@@ -4,6 +4,11 @@ public class Profissao {
 
     private String nome;
 
+
+    public String exibirProfissao() {
+        return "profissão: " + nome;
+    }
+
     public Profissao(String nome){
         this.nome = nome;
     }
