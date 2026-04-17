@@ -22,6 +22,11 @@ public class Funcionario {
         this.profissao = profissao;
     }
 
+    public String exibirDados() {
+        return "nome: " + nome + " | profissão: " + profissao + " | salario: " + salario + " | matricula: " + matricula;
+
+    }
+
 
     public String getNome() {
         return nome;
